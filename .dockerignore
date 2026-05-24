@@ -1,0 +1,43 @@
+# Node dependencies — rebuilt inside Docker 
+node_modules 
+npm-debug.log* 
+yarn-error.log* 
+  
+# Build artifacts 
+build/ 
+dist/ 
+.cache/ 
+  
+# Environment and secrets — NEVER in images 
+.env 
+.env.local 
+.env.*.local 
+  
+# Git 
+.git 
+.gitignore 
+  
+# CI/CD config — not needed inside container 
+.github/ 
+  
+# Dev tooling 
+.eslintrc* 
+.prettierrc* 
+*.test.js 
+*.test.ts 
+coverage/ 
+__tests__/ 
+  
+# Editor files 
+.vscode/ 
+.idea/ 
+  
+# OS files 
+.DS_Store 
+Thumbs.db 
+  
+# Docker files themselves 
+Dockerfile* 
+docker-compose* 
+README.md 
+docs/ 
